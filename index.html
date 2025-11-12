@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Rick and Morty Explorer</title>
+    <link rel="stylesheet" href="styles.css"/>
+  </head>
+  <body>
+    <header class="header">
+      <h1>Rick and Morty Explorer</h1>
+      <p class="subtitle">Busque e explore personagens em tempo real usando a API pública</p>
+    </header>
+
+    <section class="controls">
+      <form id="filtersForm" class="filters" autocomplete="off">
+        <label class="field">
+          <span>Nome</span>
+          <input id="nameInput" name="name" type="text" placeholder="Ex.: Rick, Morty..." />
+        </label>
+
+        <label class="field">
+          <span>Status</span>
+          <select id="statusSelect" name="status">
+            <option value="all">Todos</option>
+            <option value="alive">Alive</option>
+            <option value="dead">Dead</option>
+            <option value="unknown">Unknown</option>
+          </select>
+        </label>
+
+        <button id="searchBtn" type="submit" class="btn primary">Buscar</button>
+        <button id="clearBtn" type="button" class="btn">Limpar</button>
+      </form>
+
+      <div id="feedback" class="feedback" aria-live="polite"></div>
+    </section>
+
+    <main>
+      <section id="cardsContainer" class="cards" aria-live="polite"></section>
+
+      <nav class="pagination" aria-label="Paginação">
+        <button id="prevBtn" class="btn" type="button">← Anterior</button>
+        <span id="pageInfo" class="page-info">Página 1</span>
+        <button id="nextBtn" class="btn" type="button">Próxima →</button>
+      </nav>
+    </main>
+
+    <footer class="footer">
+      <small>
+        Dados por <a href="https://rickandmortyapi.com/" target="_blank" rel="noreferrer">The Rick and Morty API</a>.
+        Projeto acadêmico (HTML, CSS e JavaScript).
+      </small>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
